@@ -1,0 +1,16 @@
+package Exaple.Tasks.Second;
+
+import java.util.Scanner;
+
+public class SecondTask {
+    public static void outPut(){
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Пожалуйста, введите сумму перевода в рублях.");
+        Double amount = scanner.nextDouble();
+
+        boolean isValid = TransactionValidator.isValidAmount(amount); // добавьте вызов метод isValidAmount
+        if (isValid)
+            System.out.println("Спасибо! Ваш перевод на сумму " + amount + " р. успешно выполнен.");
+    }
+}
